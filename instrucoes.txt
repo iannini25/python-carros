@@ -1,0 +1,30 @@
+Você é programador(a) júnior e recebeu o arquivo numero_veiculos.csv, com a frota de veículos dos
+municípios de Minas Gerais em 2025. A fonte dos dados é https://basedosdados.org/.
+Colunas: ano, mes, sigla_uf, id_municipio, id_municipio_nome, tipo_veiculo e quantidade.
+A coluna quantidade é o estoque da frota naquele mês. Somar os doze meses conta o mesmo veículo
+várias vezes. Use somente o mês mais recente: dezembro de 2025 (ano = 2025 e mes = 12).
+PASSO 1 — Tratar os dados no código
+1. No app.py, carregue numero_veiculos.csv com pandas.
+2. Filtre apenas as cidades Belo Horizonte, Betim e Contagem (coluna id_municipio_nome).
+3. Mantenha apenas dezembro de 2025.
+4. Trabalhe, no mínimo, com as colunas id_municipio_nome, tipo_veiculo e quantidade. Cada
+cidade deve ter uma linha por tipo de veículo.
+5. O tratamento fica somente no código. Não crie outro arquivo de dados.
+Orientação: tipos com quantidade igual a zero podem ser removidos, para o gráfico de pizza ficar legível. Isso não
+é obrigatório. Se o arquivo for xlsx, leia com o openpyxl. O python-calamine também deve estar no
+requirements.txt.
+Você é programador(a) júnior e recebeu o arquivo numero_veiculos.csv, com a frota de veículos dos
+municípios de Minas Gerais em 2025. A fonte dos dados é https://basedosdados.org/.
+Colunas: ano, mes, sigla_uf, id_municipio, id_municipio_nome, tipo_veiculo e quantidade.
+A coluna quantidade é o estoque da frota naquele mês. Somar os doze meses conta o mesmo veículo
+várias vezes. Use somente o mês mais recente: dezembro de 2025 (ano = 2025 e mes = 12).
+PASSO 1 — Tratar os dados no código
+1. No app.py, carregue numero_veiculos.csv com pandas.
+2. Filtre apenas as cidades Belo Horizonte, Betim e Contagem (coluna id_municipio_nome).
+3. Mantenha apenas dezembro de 2025.
+4. Trabalhe, no mínimo, com as colunas id_municipio_nome, tipo_veiculo e quantidade. Cada
+cidade deve ter uma linha por tipo de veículo.
+5. O tratamento fica somente no código. Não crie outro arquivo de dados.
+Orientação: tipos com quantidade igual a zero podem ser removidos, para o gráfico de pizza ficar legível. Isso não
+é obrigatório. Se o arquivo for xlsx, leia com o openpyxl. O python-calamine também deve estar no
+requirements.txt.
